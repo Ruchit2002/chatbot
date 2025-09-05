@@ -1,0 +1,72 @@
+<!-- home/templates/home/index.html -->
+{% extends 'home/base.html' %}
+
+{% block title %}Welcome to Our Platform{% endblock %}
+
+{% block content %}
+<div class="container">
+    <header class="hero-section">
+        <h1 class="main-title">Welcome to Our <span class="highlight">Platform</span></h1>
+        <p class="subtitle">Experience seamless communication with our intelligent chatbot. Get instant answers and support whenever you need it.</p>
+    </header>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon blue-bg">
+                <span class="icon-text">24</span>
+            </div>
+            <h3 class="feature-title">24/7 Support</h3>
+            <p class="feature-description">Always available to help you</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon blue-bg">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <h3 class="feature-title">Instant Responses</h3>
+            <p class="feature-description">Get answers in real-time</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon blue-bg">
+                <i class="fas fa-brain"></i>
+            </div>
+            <h3 class="feature-title">Smart Assistance</h3>
+            <p class="feature-description">Intelligent and helpful responses</p>
+        </div>
+    </div>
+</div>
+
+<!-- Chatbot Button -->
+<button class="chatbot-trigger" id="chatbotTrigger">
+    <i class="fas fa-comments"></i>
+</button>
+
+<!-- Chatbot Modal -->
+<div class="chatbot-modal" id="chatbotModal">
+    <div class="chatbot-header">
+        <h3>Chat Assistant</h3>
+        <button class="close-btn" id="closeBtn">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    <div class="chatbot-body">
+        <div class="chat-messages" id="chatMessages">
+            <div class="bot-message">
+                <div class="message-content">Hello! How can I help you today?</div>
+            </div>
+        </div>
+    </div>
+    <div class="chatbot-footer">
+        <div class="input-group">
+            <input type="text" id="messageInput" placeholder="Type your message..." class="message-input">
+            <button class="send-btn" id="sendBtn">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Backdrop -->
+<div class="modal-backdrop" id="modalBackdrop"></div>
+{% endblock %}
